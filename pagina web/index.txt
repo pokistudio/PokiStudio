@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PokiStudio - Gestión de Redes Sociales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>PokiStudio</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Servicios</a></li>
+            <li><a href="#">Planes</a></li>
+            <li><a href="#">Estrategias</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Impulsa tus Redes Sociales</h2>
+    <p>Gestionamos y optimizamos tus perfiles para que tu marca crezca y destaque.</p>
+    <button>Ver Servicios</button>
+</section>
+
+<section class="productos">
+    <h2>Servicios Destacados</h2>
+
+    <div class="grid-productos">
+
+        <div class="producto">
+            <h3>Gestión de Instagram</h3>
+            <p>Contenido estratégico y crecimiento orgánico de tu comunidad.</p>
+            <button>Ver más</button>
+        </div>
+
+        <div class="producto">
+            <h3>Publicidad en Redes</h3>
+            <p>Campañas optimizadas para atraer clientes reales.</p>
+            <button>Ver más</button>
+        </div>
+
+        <div class="producto">
+            <h3>Diseño de Contenido</h3>
+            <p>Posts creativos y profesionales para tu marca.</p>
+            <button>Ver más</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="servicios">
+    <h2>Servicios CoreX</h2>
+
+    <div class="servicio">
+        <h3>Planificación de Contenido</h3>
+        <p>Organizamos tu calendario para mantener constancia y calidad.</p>
+    </div>
+
+    <div class="servicio">
+        <h3>Análisis de Métricas</h3>
+        <p>Evaluamos resultados para mejorar tu rendimiento digital.</p>
+    </div>
+
+    <div class="servicio">
+        <h3>Gestión Completa</h3>
+        <p>Nos encargamos de tus redes mientras tú te enfocas en tu negocio.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 CoreX - Gestión de Redes Sociales</p>
+</footer>
+
+</body>
+</html>
